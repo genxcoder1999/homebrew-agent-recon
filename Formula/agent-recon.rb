@@ -1,9 +1,9 @@
 # Homebrew formula for Agent Recon
 #
 # This is a template. Before publishing to a tap:
-#   1. Replace 1.2.2 with the release version (e.g. 1.0.0)
-#   2. Replace 008cc55ff5c271f14b6f5a14de10d481eeeb80446c4eabc560608a9596614721 with the tarball SHA-256 hash
-#   3. Replace https://registry.npmjs.org/agent-recon/-/agent-recon-1.2.2.tgz with the release tarball URL
+#   1. Replace 1.3.0 with the release version (e.g. 1.0.0)
+#   2. Replace 487919be4dbb65f54e6590ab9d58f601926929de9505dde8dd2097319cba2c6b with the tarball SHA-256 hash
+#   3. Replace https://registry.npmjs.org/agent-recon/-/agent-recon-1.3.0.tgz with the release tarball URL
 #
 # To test locally:
 #   brew install --build-from-source ./agent-recon.rb
@@ -11,8 +11,8 @@
 class AgentRecon < Formula
   desc "Real-time observability dashboard for Claude Code sessions"
   homepage "https://www.agent-recon.net"
-  url "https://registry.npmjs.org/agent-recon/-/agent-recon-1.2.2.tgz"
-  sha256 "008cc55ff5c271f14b6f5a14de10d481eeeb80446c4eabc560608a9596614721"
+  url "https://registry.npmjs.org/agent-recon/-/agent-recon-1.3.0.tgz"
+  sha256 "487919be4dbb65f54e6590ab9d58f601926929de9505dde8dd2097319cba2c6b"
   license :cannot_represent  # Proprietary — see LICENSE file
 
   depends_on "node@22"
